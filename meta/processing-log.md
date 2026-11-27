@@ -351,3 +351,38 @@ Auto-appended by `process_staged.py` on every non-preview run. Each entry record
 - Processed: 30 entries (9065-9094)
 - Backlog rows recorded as pending (excluded): 0
 - Tags: keyword auto-tagged
+
+## 2026-11-27 - Digital Promise
+- Source slug: `digital-promise`
+- Scraped: 20 total, 20 ready, 0 backlog
+- Processed: 20 entries (9095-9114)
+- Backlog rows recorded as pending (excluded): 0
+- Tags: keyword auto-tagged
+
+## 2026-11-27 - The Education Trust
+- Source slug: `edtrust`
+- Scraped: 10 total, 10 ready, 0 backlog
+- Processed: 10 entries (9115-9124)
+- Backlog rows recorded as pending (excluded): 0
+- Tags: keyword auto-tagged
+
+## 2026-11-27 - Learning Policy Institute
+- Source slug: `lpi-briefs`
+- Scraped: 2 total, 2 ready, 0 backlog
+- Processed: 2 entries (9125-9126)
+- Backlog rows recorded as pending (excluded): 0
+- Tags: keyword auto-tagged
+
+## 2026-11-27 - Mathematica
+- Source slug: `mathematica`
+- Scraped: 5 total, 5 ready, 0 backlog
+- Processed: 5 entries (9127-9131)
+- Backlog rows recorded as pending (excluded): 0
+- Tags: keyword auto-tagged
+
+## 2026-11-27 - WestEd
+- Source slug: `wested`
+- Scraped: 9 total, 9 ready, 0 backlog
+- Processed: 9 entries (9132-9140)
+- Backlog rows recorded as pending (excluded): 2
+- Tags: keyword auto-tagged

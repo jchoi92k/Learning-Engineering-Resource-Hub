@@ -4,18 +4,18 @@
 
 ## Domain
 
-- [k-12](k-12.md) — 904 entries
-- [math-education](math-education.md) — 533 entries
-- [literacy](literacy.md) — 426 entries
+- [k-12](k-12.md) — 911 entries
+- [math-education](math-education.md) — 535 entries
+- [literacy](literacy.md) — 432 entries
 - [learning-engineering](learning-engineering.md) — 302 entries
-- [english-learners](english-learners.md) — 225 entries
-- [higher-ed](higher-ed.md) — 215 entries
+- [english-learners](english-learners.md) — 226 entries
+- [higher-ed](higher-ed.md) — 218 entries
 - [early-childhood](early-childhood.md) — 212 entries
-- [school-discipline](school-discipline.md) — 32 entries
+- [school-discipline](school-discipline.md) — 35 entries
 
 ## Method
 
-- [computer-assisted-learning](computer-assisted-learning.md) — 260 entries
+- [computer-assisted-learning](computer-assisted-learning.md) — 270 entries
 - [longitudinal](longitudinal.md) — 203 entries
 - [response-to-intervention](response-to-intervention.md) — 189 entries
 - [rct](rct.md) — 85 entries
@@ -32,14 +32,14 @@
 
 ## Topic
 
-- [college-access](college-access.md) — 432 entries
-- [formative-assessment](formative-assessment.md) — 409 entries
-- [sel](sel.md) — 295 entries
-- [professional-development](professional-development.md) — 287 entries
-- [career-readiness](career-readiness.md) — 245 entries
+- [college-access](college-access.md) — 435 entries
+- [formative-assessment](formative-assessment.md) — 416 entries
+- [sel](sel.md) — 300 entries
+- [professional-development](professional-development.md) — 289 entries
+- [career-readiness](career-readiness.md) — 260 entries
 - [personalized-learning](personalized-learning.md) — 141 entries
-- [inclusive-design](inclusive-design.md) — 127 entries
-- [attendance](attendance.md) — 112 entries
+- [inclusive-design](inclusive-design.md) — 131 entries
+- [attendance](attendance.md) — 114 entries
 - [open-datasets](open-datasets.md) — 101 entries
 - [dropout-prevention](dropout-prevention.md) — 97 entries
 - [digital-learning-platforms](digital-learning-platforms.md) — 79 entries
@@ -59,9 +59,9 @@
 
 ## Affiliation
 
-- [lpi](lpi.md) — 357 entries
-- [edtrust](edtrust.md) — 325 entries
-- [digital-promise](digital-promise.md) — 286 entries
+- [lpi](lpi.md) — 362 entries
+- [edtrust](edtrust.md) — 340 entries
+- [digital-promise](digital-promise.md) — 309 entries
 - [wwc](wwc.md) — 165 entries
 - [aims](aims.md) — 47 entries
 - [jedm](jedm.md) — 39 entries

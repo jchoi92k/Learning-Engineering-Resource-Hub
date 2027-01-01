@@ -1,8 +1,8 @@
 # Renaissance AI and Education Resource Hub — UChicago Consortium on School Research
 
-> 325 entries from UChicago Consortium on School Research.
+> 329 entries from UChicago Consortium on School Research.
 > Compact form: entry number, title, URL, type, tags. Descriptions for these entries: https://jchoi92k.github.io/Learning-Engineering-Resource-Hub/llms-full-uchicago-consortium-on-school-research.txt
-> Root index of all sources: https://jchoi92k.github.io/Learning-Engineering-Resource-Hub/llms.txt · Last updated: 2026-10-27
+> Root index of all sources: https://jchoi92k.github.io/Learning-Engineering-Resource-Hub/llms.txt · Last updated: 2027-01-01
 
 - 952. [Understanding 5Essentials School Averages and School Climate Malleability](https://consortium.uchicago.edu/publications/5Essentials-2026-malleability-and-student-groups) | report | formative-assessment, k-12, longitudinal, sel, student-belonging
 - 953. [Research Agenda 2026–30](https://consortium.uchicago.edu/publications/research-agenda-2026-30) | report | higher-ed, k-12, professional-development
@@ -329,3 +329,7 @@
 - 9008. [What We Know About Learning](https://consortium.uchicago.edu/publications/what-we-know-about-learning) | report | math-education
 - 9027. [The Landscape of Career Readiness Opportunities in Chicago Public Schools](https://consortium.uchicago.edu/publications/the-landscape-of-career-readiness-opportunities-in-chicago-public-schools) | report | career-readiness, college-access, k-12
 - 9056. [The Educational Attainment of Chicago Public Schools Students](https://consortium.uchicago.edu/publications/the-educational-attainment-of-Chicago-Public-Schools-students-2025) | report | college-access
+- 9138. [5Essentials Survey Trends in Chicago Public Schools](https://consortium.uchicago.edu/publications/5Essentials-survey-trends-in-chicago-public-schools) | report | k-12, sel
+- 9139. [From Recovery to Acceleration](https://consortium.uchicago.edu/publications/from-recovery-to-acceleration) | report | k-12, literacy
+- 9140. [Conditions Shaping Whole School Safety Implementation](https://consortium.uchicago.edu/publications/conditions-shaping-whole-school-safety-implementation) | report | k-12
+- 9141. [Planning for Safety](https://consortium.uchicago.edu/publications/planning-for-safety) | report | k-12

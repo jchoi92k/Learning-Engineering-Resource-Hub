@@ -1,5 +1,5 @@
 # Renaissance AI and Education Resource Hub — Learning Policy Institute (full)
-# 358 entries with descriptions | Last updated: 2026-10-27
+# 363 entries with descriptions | Last updated: 2027-01-01
 # Compact list: https://jchoi92k.github.io/Learning-Engineering-Resource-Hub/llms-learning-policy-institute.txt · Root index: https://jchoi92k.github.io/Learning-Engineering-Resource-Hub/llms.txt
 
 ---
@@ -8949,5 +8949,130 @@ tags: [career-readiness, college-access, k-12, lpi, sel]
 ```
 
 The School of Business and Tourism is a Los Angeles high school redesigned as a community school using Linked Learning pathways, project-based learning, updated site roles, and a self-regulation space. Despite serving a higher-need population, the school outperformed the district on state assessments, offering a model for secondary school redesign.
+
+---
+
+---
+
+### 9133. A Path to Teacher Workforce Transformation in New Mexico
+
+```yaml
+url: "https://learningpolicyinstitute.org/product/new-mexico-teacher-workforce-transformation-report"
+type: report
+source: "Learning Policy Institute"
+url_confirmed: true
+description_inferred: false
+description_source: listing
+date_added: 2027-01-01
+published_date: 2026-12-21
+date_source: listing
+authors: ["Lucy Sorensen", "Tara Kini", "Margo Pedersen", "Linda Darling-Hammond"]
+document_url: null
+doi: null
+license: null
+tags: [career-readiness, lpi]
+```
+
+New Mexico’s teacher workforce investments helped decrease vacancies and improve educator preparation, compensation, working conditions, and diversity. Despite progress, shortages continue in some areas, and student access to qualified teachers remains unequal. Findings point to opportunities to align these investments into a coherent system supporting teachers throughout their careers.
+
+---
+
+---
+
+### 9134. 2025–2026: Annual Impact Report
+
+```yaml
+url: "https://learningpolicyinstitute.org/product/2025-2026-annual-report"
+type: report
+source: "Learning Policy Institute"
+url_confirmed: true
+description_inferred: false
+description_source: listing
+date_added: 2027-01-01
+published_date: 2026-12-02
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [career-readiness, lpi]
+```
+
+In 2025-2026, LPI’s research, policy analyses, and networks informed policy and practice on issues critical to education quality and equity, including early learning, the educator workforce, school and system redesign, and school finance.
+
+---
+
+---
+
+### 9135. Trends in California's Teacher Workforce: Understanding Supply, Demand, and Shortages
+
+```yaml
+url: "https://learningpolicyinstitute.org/product/gdtf-trends-californias-teacher-workforce-understanding-supply-demand-shortages"
+type: report
+source: "Learning Policy Institute"
+url_confirmed: true
+description_inferred: false
+description_source: listing
+date_added: 2027-01-01
+published_date: 2026-05-07
+date_source: listing
+authors: ["Melanie Leung-Gagné", "Desiree Carver-Thomas", "Lucy Sorensen", "Tara Kini", "Susan Kemper Patrick", "Tiffany S. Tan", "Linda Darling-Hammond"]
+document_url: null
+doi: null
+license: null
+tags: [career-readiness, lpi]
+```
+
+California's teacher shortage crisis has tripled the number of teachers practicing with substandard credentials since 2012–13, disproportionately impacting students of color and low-income communities. While recent state investments have increased well-prepared teachers significantly, many programs are sunsetting. Sustained, coordinated policy action is needed to stabilize the state’s workforce.
+
+---
+
+---
+
+### 9136. Texas Teacher Workforce Policy: Evolving from Short-Term Solutions to Comprehensive Investment
+
+```yaml
+url: "https://learningpolicyinstitute.org/product/tx-teacher-workforce-policy-brief"
+type: report
+source: "Learning Policy Institute"
+url_confirmed: true
+description_inferred: false
+description_source: listing
+date_added: 2027-01-01
+published_date: 2026-11-06
+date_source: listing
+authors: ["Victoria Wang"]
+document_url: null
+doi: null
+license: null
+tags: [career-readiness, lpi, professional-development]
+```
+
+After decades of addressing teacher shortages through for-profit alternative certification and uncertified hires, Texas has shifted toward comprehensive, interconnected investments in teacher recruitment, preparation, certification, mentoring, and compensation, culminating in landmark 2025 legislation. The arc of Texas’ teacher workforce policy offers lessons to states facing teacher shortages.
+
+---
+
+---
+
+### 9137. Student Achievement Gains and California’s Residency-Prepared Teachers
+
+```yaml
+url: "https://learningpolicyinstitute.org/product/ca-student-achievement-gains-residency-prepared-teachers-brief"
+type: report
+source: "Learning Policy Institute"
+url_confirmed: true
+description_inferred: false
+description_source: listing
+date_added: 2027-01-01
+published_date: 2026-11-03
+date_source: listing
+authors: ["Susan Kemper Patrick", "Tiffany S. Tan"]
+document_url: null
+doi: null
+license: null
+tags: [k-12, lpi, math-education, professional-development]
+```
+
+California’s investment in teacher residencies is yielding measurable benefits for students, teachers, and districts, with students of residency-prepared teachers in grades 4–8 showing gains in math and elementary students showing gains in English language arts. Residencies offer a comprehensive teacher preparation model and a path to achievement growth for students.
 
 ---

@@ -1,5 +1,5 @@
 # Renaissance AI and Education Resource Hub — UChicago Consortium on School Research (full)
-# 325 entries with descriptions | Last updated: 2026-10-27
+# 329 entries with descriptions | Last updated: 2027-01-01
 # Compact list: https://jchoi92k.github.io/Learning-Engineering-Resource-Hub/llms-uchicago-consortium-on-school-research.txt · Root index: https://jchoi92k.github.io/Learning-Engineering-Resource-Hub/llms.txt
 
 ---
@@ -8124,5 +8124,105 @@ tags: [college-access]
 ```
 
 This annual report looks closely at how CPS students are progressing on the path to and through high school and college. In particular, we examine three key milestones: high school graduation, college enrollment, and college completion, and track how rates on these milestones have changed across time. These rates are then used to calculate an updated Post-secondary Attainment Index (PAI) which represents the proportion of current CPS ninth-graders who would complete any degree or certificate from a two-year or four-year college within 10 years, if current rates of attainment were to hold constant over the next decade.
+
+---
+
+---
+
+### 9138. 5Essentials Survey Trends in Chicago Public Schools
+
+```yaml
+url: "https://consortium.uchicago.edu/publications/5Essentials-survey-trends-in-chicago-public-schools"
+type: report
+source: "UChicago Consortium on School Research"
+url_confirmed: true
+description_inferred: false
+description_source: page-abstract
+date_added: 2027-01-01
+published_date: 2026-12
+date_source: listing
+authors: ["Holly Hart", "Christopher Young", "Gregory Pollard", "Luvuyo Magwaza"]
+document_url: null
+doi: null
+license: null
+tags: [k-12, sel]
+```
+
+A positive climate and strong school organization are fundamentally important for student learning. Understanding how students and staff experience the school environment through surveys can provide a holistic picture of the school’s organization and inform improvement efforts. The 5Essentials Survey measures schools’ capacity to improve in five areas: Effective Leaders, Collaborative Teachers, Supportive Environment, Involved Families, and Ambitious Instruction.This analysis of 5Essentials Survey data in CPS provides a high-level description of trends from 2011 to 2024 in student and teacher perceptions of school climate and organization in both elementary and high schools. It shows trends in the survey measures that comprise each of the five essentials in the years prior to the COVID-19 pandemic (2011–19), through the year of remote/hybrid instruction due to the pandemic (2021), and in the years that followed through 2024, looking at the extent to which measures recovered to pre-pandemic levels. It does not include 2020, during which survey administration was interrupted by the COVID-19 pandemic.These trends can provide a districtwide context, as well as context for individual schools. Unlike other reports on trends in the 5Essentials Survey, this analysis adjusts for changes in the characteristics of students and schools over time, allowing for more accurate comparisons by representing results as if all groups were similar each year. For each essential, we highlight notable patterns to continue to watch. This study does not examine the mechanisms behind these patterns.
+
+---
+
+---
+
+### 9139. From Recovery to Acceleration
+
+```yaml
+url: "https://consortium.uchicago.edu/publications/from-recovery-to-acceleration"
+type: report
+source: "UChicago Consortium on School Research"
+url_confirmed: true
+description_inferred: false
+description_source: page-abstract
+date_added: 2027-01-01
+published_date: 2026-12
+date_source: listing
+authors: ["Julia A. Gwynne", "Elaine Allensworth", "Laura Davis", "Vanessa Gutiérrez", "Luvuyo Magwaza", "Alex Gordon"]
+document_url: null
+doi: null
+license: null
+tags: [k-12, literacy]
+```
+
+This brief examines the first three years of implementation of Skyline, the Chicago Public Schools (CPS) standards-aligned curriculum, and how the curriculum and its professional learning opportunities were related to student outcomes in grades K-2 English language arts (ELA). CPS launched Skyline in 2021 as a product of their Curriculum Equity Initiative, which sought to address longstanding resource gaps related to access to high-quality instructional materials across its schools. Skyline materials are available for free to schools.
+
+---
+
+---
+
+### 9140. Conditions Shaping Whole School Safety Implementation
+
+```yaml
+url: "https://consortium.uchicago.edu/publications/conditions-shaping-whole-school-safety-implementation"
+type: report
+source: "UChicago Consortium on School Research"
+url_confirmed: true
+description_inferred: false
+description_source: page-abstract
+date_added: 2027-01-01
+published_date: 2026-12
+date_source: listing
+authors: ["David W. Johnson", "Christina L. Scanlon"]
+document_url: null
+doi: null
+license: null
+tags: [k-12]
+```
+
+The report draws on focus groups, interviews, and open-ended survey responses collected from students, parents and caregivers, educators, and administrators across multiple CPS high schools during the 2024–25 school year—the first year of formal districtwide implementation of the Whole School Safety policy
+
+---
+
+---
+
+### 9141. Planning for Safety
+
+```yaml
+url: "https://consortium.uchicago.edu/publications/planning-for-safety"
+type: report
+source: "UChicago Consortium on School Research"
+url_confirmed: true
+description_inferred: false
+description_source: page-abstract
+date_added: 2027-01-01
+published_date: 2026-12
+date_source: listing
+authors: ["David W. Johnson", "Christina L. Scanlon", "Rebecca Hinze-Pifer"]
+document_url: null
+doi: null
+license: null
+tags: [k-12]
+```
+
+The report presents findings from an analysis of the content of Whole School Safety plans submitted by CPS high schools between 2021 and 2024, during the developmental period that preceded adoption of the district’s WSS Policy. The plans represent a systemwide record of how high schools initially conceptualized safety and the types of strategies they prioritized.
 
 ---

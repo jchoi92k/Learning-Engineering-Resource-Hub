@@ -1,5 +1,5 @@
 # Renaissance AI and Education Resource Hub — The Education Trust (full)
-# 325 entries with descriptions | Last updated: 2026-10-27
+# 340 entries with descriptions | Last updated: 2027-01-01
 # Compact list: https://jchoi92k.github.io/Learning-Engineering-Resource-Hub/llms-the-education-trust.txt · Root index: https://jchoi92k.github.io/Learning-Engineering-Resource-Hub/llms.txt
 
 ---
@@ -8124,5 +8124,380 @@ tags: [college-access, edtrust, higher-ed]
 ```
 
 This EdTrust piece examines federal accountability for colleges at a time of growing public doubt about the value of a degree, rising costs and student debt. It notes that the 2025 One Big Beautiful Bill Act created a "do-no-harm" earnings test requiring programs with access to federal loans to show that their graduates out-earn working adults without that credential. EdTrust calls this a step in the right direction but argues for a more comprehensive, student-centred accountability system, which it sets out as five principles.
+
+---
+
+---
+
+### 9118. The State of a Strong and Diverse Teacher Workforce in Michigan
+
+```yaml
+url: "https://edtrust.org/rti/the-state-of-a-strong-and-diverse-teacher-workforce-in-michigan/"
+type: tool
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-12-18
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [career-readiness, edtrust]
+```
+
+This EdTrust learning module, written for families, advocates and policymakers, examines the representation, preparation and retention of teachers in Michigan. It reports that 71% of teachers in the state's high-poverty schools are experienced (three or more years), compared with 88% in low-poverty schools, and that only 13% of Michigan teachers are teachers of color while 38% of students are students of color. The module covers research on why teacher diversity matters, data on teacher preparation and enrollment, workplace challenges for teachers of color, and recommendations for advocates, with a district map comparing teacher and student demographics for 2025-26.
+
+---
+
+---
+
+### 9119. A Reader at Every Age: The Case for Supporting Adolescent Literacy
+
+```yaml
+url: "https://edtrust.org/rti/a-reader-at-every-age-the-case-for-supporting-adolescent-literacy/"
+type: report
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: page-meta
+date_added: 2027-01-01
+published_date: 2026-12-14
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [edtrust, literacy]
+```
+
+At every age, students deserve the opportunity to become strong, confident readers. Adolescent literacy opens doors to knowledge, opportunity, and agency
+
+---
+
+---
+
+### 9120. Still Legal, Still Harmful, A 50-State Scan of Corporal Punishment Policies and Data
+
+```yaml
+url: "https://edtrust.org/rti/still-legal-still-harmful-a-50-state-scan-of-corporal-punishment-policies-and-data/"
+type: tool
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-12-08
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [attendance, edtrust, school-discipline, sel]
+```
+
+EdTrust, with IDRA and Lives in the Balance, built a 50-state scan of corporal punishment laws for public and private schools and paired it with 2023-24 Civil Rights Data Collection data on the practice in public schools. The scan finds corporal punishment explicitly allowed in 15 states, banned in public schools in 30 states and D.C., and unaddressed in state law in five. It also finds the practice concentrated in the South, private schools largely unregulated, and loopholes in states with bans, while Black and American Indian/Alaska Native students are the most likely to be struck. The authors recommend state bans that cover all public and private schools and federal passage of the Protecting Our Students in Schools Act.
+
+---
+
+---
+
+### 9121. From a School-to-Prison Pipeline to School-to-Possibility Pipeline: A Roadmap
+
+```yaml
+url: "https://edtrust.org/rti/from-a-school-to-prison-pipeline-to-school-to-possibility-pipeline-a-roadmap/"
+type: report
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-12-08
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [edtrust, school-discipline]
+```
+
+This EdTrust roadmap for district and school leaders argues that the debate over school resource officers and other hardening measures misses what research shows creates safer schools: a positive school climate that fosters belonging and supports students' social, emotional and academic development. It sorts schools into five types, from "school-to-prison pipeline" schools that rely on physical security to "school-to-possibility pipeline" schools that have removed it in favour of practices that address the root causes of violence. For each type, it describes six policy areas (professional development, family and community engagement, school staff, curricula, discipline and wraparound supports) and lists questions advocates can ask to move schools along that spectrum.
+
+---
+
+---
+
+### 9122. Representational Balance in Books: A Guide for Librarians
+
+```yaml
+url: "https://edtrust.org/rti/representational-balance-in-books-a-guide-for-librarians/"
+type: framework
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-12-01
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [edtrust, inclusive-design]
+```
+
+Citing PEN America's count of nearly 12,000 books banned in public schools in 2025-26, which disproportionately targeted books by authors of color and LGBTQ authors, EdTrust has adapted its Tool for Representational Balance in Books for library practice. The guide gives librarians shared criteria and language for assessing how people and communities are represented in books. It offers practical guidance on selecting new titles, auditing and weeding collections, recommending books, responding to challenges, and handling state laws and local censorship pressures.
+
+---
+
+---
+
+### 9123. Look Again: What the 2023-24 Civil Rights Data Collection Shows About Educational Access and Exclusion
+
+```yaml
+url: "https://edtrust.org/rti/what-civil-rights-data-collection-shows-about-educational-access-and-exclusion/"
+type: report
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-11-19
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [career-readiness, edtrust, school-discipline]
+```
+
+This brief comes from the Civil Rights Data Defense, a collaboration between EdTrust, AdvancED Equity and an advisory board. It analyzes the 2023-24 Civil Rights Data Collection after the Department of Education released the data late and without its usual analyses. The brief documents disparities for students of color, multilingual learners and students with disabilities in discipline, access to advanced coursework, the educator workforce, and access to a safe and supportive school environment. It is intended to help advocates, educators and parents use CRDC data to address those disparities.
+
+---
+
+---
+
+### 9124. Progressive Taxation Strategies to Strengthen State Financial Aid
+
+```yaml
+url: "https://edtrust.org/rti/progressive-taxation-strategies-to-strengthen-state-financial-aid/"
+type: report
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-11-18
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [college-access, edtrust, higher-ed]
+```
+
+State financial aid has not kept pace with rising college costs, and federal cuts are adding pressure to state budgets. Drawing on an analysis of state financial aid funding and tax policies, with examples from Massachusetts and Washington, this EdTrust report examines how progressive taxation can fund college affordability more sustainably. It recommends that states dedicate progressive tax revenue to higher education and financial aid rather than rely on regressive sources such as lotteries, strengthen need-based aid, and establish permanent emergency grant programs so students can enroll and complete their degrees.
+
+---
+
+---
+
+### 9125. How Colleges Can Build Better Emergency Aid Programs
+
+```yaml
+url: "https://edtrust.org/rti/how-colleges-can-build-better-emergency-aid-programs/"
+type: framework
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-11-12
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [college-access, edtrust, higher-ed]
+```
+
+Drawing on an analysis of 111 college and university websites and insights from higher education practitioners, this EdTrust guide finds that many institutions make emergency aid hard to obtain. Complicated applications, heavy documentation requirements, unclear eligibility rules and punitive-sounding language can discourage students in financial crisis from seeking help. The guide recommends that colleges, funders and state agencies simplify applications, improve transparency, reduce administrative barriers, and integrate emergency aid into broader student success and basic-needs strategies to support persistence and completion.
+
+---
+
+---
+
+### 9126. Higher Education Student Survey: National and State Findings on Student Perceptions of Access, Opportunity, and Success
+
+```yaml
+url: "https://edtrust.org/rti/higher-education-student-survey/"
+type: report
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-11-10
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [college-access, edtrust, higher-ed]
+```
+
+EdTrust commissioned John Zogby Strategies to conduct a national survey of college students, with a targeted look at Texas, Tennessee and Louisiana, on how anti-DEI laws and policies are affecting students' learning experiences, sense of belonging and access to campus supports. Of surveyed students, 83% say support programs, scholarships or a sense of community factored into their choice of school, yet 74% of those students report that these programs have been reduced, discontinued, restructured or renamed. The survey also finds that 63% of students believe they can influence decisions at their institutions, a result the authors read as a reason to treat students as critical voices in shaping campus conditions.
+
+---
+
+---
+
+### 9127. Going for Gold: Setting the Standard for Michigan Achievement
+
+```yaml
+url: "https://edtrust.org/rti/going-for-gold-setting-the-standard-for-michigan-achievement/"
+type: report
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-11-10
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [edtrust]
+```
+
+EdTrust-Midwest's State of Michigan Education Report analyzes 23 measures across five indicators: academic outcomes, college readiness and success, student well-being, opportunity to learn, and fair funding. It notes gains in graduation rates and college affordability. It also finds that only 38.2% of third graders are proficient in reading and 33.3% of seventh graders in math, that schools average about 565 students per counselor, and that the highest-poverty districts receive about $1,728 less per pupil than the lowest-poverty districts. The report sets out five policy priorities for state leaders: fair funding, evidence-based literacy, well-staffed schools, equitable postsecondary pathways, and transparency and accountability.
+
+---
+
+---
+
+### 9128. How Data Can Solve the Chronic Absenteeism Crisis
+
+```yaml
+url: "https://edtrust.org/rti/how-data-can-solve-the-chronic-absenteeism-crisis/"
+type: report
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-11-05
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [attendance, edtrust]
+```
+
+Chronic absenteeism, defined as missing more than 10% of school days in a year, is described here as one of the largest barriers to academic success, particularly for students of color, students from low-income backgrounds, immigrant and undocumented students, and students with disabilities. This EdTrust brief examines how strong attendance data tools can make these students visible. It outlines five strategies that state leaders and policymakers can use to strengthen attendance data systems, improve transparency and give schools the information they need to reduce chronic absenteeism, and it highlights practices it considers worth state investment.
+
+---
+
+---
+
+### 9129. The State of Funding Equity Data Tool
+
+```yaml
+url: "https://edtrust.org/rti/the-state-of-funding-equity-data-tool/"
+type: tool
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: page-meta
+date_added: 2027-01-01
+published_date: 2026-10-28
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [edtrust]
+```
+
+Understanding where funding gaps persist in your state is the first step toward holding leaders accountable for shortchanging students. Use this tool to explore EdTrust’s latest analysis of school funding equity across the country
+
+---
+
+---
+
+### 9130. Funding Gaps 2026 – Technical Appendix
+
+```yaml
+url: "https://edtrust.org/rti/funding-gaps-technical-appendix/"
+type: report
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-10-28
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [edtrust]
+```
+
+This technical appendix documents the data and methods behind EdTrust's Funding Gaps 2026 report, which compares state and local revenues per student across 12,927 regular public school districts serving 45.9 million students. It draws on Census school finance and poverty estimates, NCES Common Core of Data and EdFacts enrollment files, and BLS inflation data. Revenues are averaged over fiscal years 2022–2024 and adjusted for charter pass-throughs, inflation and regional labor costs, and districts are grouped into enrollment-weighted quartiles by poverty rate, share of students of color, or share of English learners. The appendix also lists the sample exclusions and the state-specific exceptions.
+
+---
+
+---
+
+### 9131. Funding Gaps Glossary
+
+```yaml
+url: "https://edtrust.org/rti/funding-gaps-glossary/"
+type: report
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-10-28
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [edtrust]
+```
+
+This glossary defines the terms used in EdTrust's Funding Gaps report and its State of Funding Equity data tool. Its entries include funding formula, local fiscal capacity, per-pupil revenue, tax effort, and the report's categories of progressive, neutral and regressive funding (the highest-need districts receiving at least 10% more, 0–10% more, or less state and local funding than the lowest-need districts). It also states how the report defines students of color and students in poverty.
+
+---
+
+---
+
+### 9132. Funding for Fairness: Revenue Inequities for States’ Highest-Need Districts
+
+```yaml
+url: "https://edtrust.org/rti/funding-gaps/"
+type: report
+source: "The Education Trust"
+url_confirmed: true
+description_inferred: false
+description_source: llm-summary
+date_added: 2027-01-01
+published_date: 2026-10-28
+date_source: listing
+authors: null
+document_url: null
+doi: null
+license: null
+tags: [edtrust, english-learners]
+```
+
+The latest edition of EdTrust's Funding Gaps analysis compares state and local school funding between the districts serving the most and the fewest students from low-income backgrounds, students of color and English learners. Nationally, high-poverty districts receive just 1% (about $200) more per student than low-poverty districts. Districts serving the most students of color receive 7% (about $1,300) less, and those serving the most English learners 5% (about $900) less, with one-third of states underfunding districts serving the most students of color and nearly half underfunding those serving the most English learners. The report recommends that states fund schools adequately, equitably and transparently, make local funding fairer, and keep public funds in public schools.
 
 ---

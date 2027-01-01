@@ -351,3 +351,38 @@ Auto-appended by `process_staged.py` on every non-preview run. Each entry record
 - Processed: 30 entries (9065-9094)
 - Backlog rows recorded as pending (excluded): 0
 - Tags: keyword auto-tagged
+
+## 2027-01-01 - Digital Promise
+- Source slug: `digital-promise`
+- Scraped: 23 total, 23 ready, 0 backlog
+- Processed: 23 entries (9095-9117)
+- Backlog rows recorded as pending (excluded): 0
+- Tags: keyword auto-tagged
+
+## 2027-01-01 - The Education Trust
+- Source slug: `edtrust`
+- Scraped: 15 total, 15 ready, 0 backlog
+- Processed: 15 entries (9118-9132)
+- Backlog rows recorded as pending (excluded): 0
+- Tags: keyword auto-tagged
+
+## 2027-01-01 - Learning Policy Institute
+- Source slug: `lpi`
+- Scraped: 3 total, 3 ready, 0 backlog
+- Processed: 3 entries (9133-9135)
+- Backlog rows recorded as pending (excluded): 0
+- Tags: keyword auto-tagged
+
+## 2027-01-01 - Learning Policy Institute
+- Source slug: `lpi-briefs`
+- Scraped: 2 total, 2 ready, 0 backlog
+- Processed: 2 entries (9136-9137)
+- Backlog rows recorded as pending (excluded): 0
+- Tags: keyword auto-tagged
+
+## 2027-01-01 - UChicago Consortium on School Research
+- Source slug: `uchicago-consortium`
+- Scraped: 4 total, 4 ready, 0 backlog
+- Processed: 4 entries (9138-9141)
+- Backlog rows recorded as pending (excluded): 0
+- Tags: keyword auto-tagged
